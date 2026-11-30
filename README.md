@@ -11,7 +11,7 @@
 <a href="https://noor.is-a.dev/"><img src="https://img.shields.io/badge/Portfolio-101826?style=for-the-badge&logo=googlechrome&logoColor=C98A2C" /></a>
 <a href="https://www.linkedin.com/in/sheikhnoorabdullah/"><img src="https://img.shields.io/badge/LinkedIn-101826?style=for-the-badge&logo=linkedin&logoColor=C98A2C" /></a>
 <a href="mailto:sheikhnoorabdullah02@gmail.com"><img src="https://img.shields.io/badge/Email-101826?style=for-the-badge&logo=gmail&logoColor=C98A2C" /></a>
-<a href="https://x.com/NoorAbdullah02"><img src="https://img.shields.io/badge/X-101826?style=for-the-badge&logo=x&logoColor=C98A2C" /></a>
+<a href="https://x.com/NoorAbdullah101"><img src="https://img.shields.io/badge/X-101826?style=for-the-badge&logo=x&logoColor=C98A2C" /></a>
 
 <br/><br/>
 
@@ -181,7 +181,7 @@ class SheikhNoorAbdullah:
 
 <div align="center">
 <a href="https://www.linkedin.com/in/sheikhnoorabdullah/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="https://x.com/NoorAbdullah02"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" /></a>
+<a href="https://x.com/NoorAbdullah101"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" /></a>
 <a href="https://www.facebook.com/sheikh.noor.abdullah"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" /></a>
 <a href="https://www.instagram.com/sheikhnoorabdullah/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
 <a href="https://www.youtube.com/@noorabdullah-dq2so"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" /></a>
