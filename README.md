@@ -1,51 +1,55 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563eb,100:0ea5e9&height=220&section=header&text=Sheikh%20Noor%20Abdullah&fontSize=46&fontColor=ffffff&fontAlignY=38&desc=ICPC%20Contestant%20%E2%80%A2%20ML%20Researcher%20%E2%80%A2%20RoboSpark%20Champion&descSize=18&descAlignY=58&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f766e,100:2563eb&height=210&section=header&text=Sheikh%20Noor%20Abdullah&fontSize=44&fontColor=ffffff&fontAlignY=36&desc=Machine-Learning%20Researcher%20%E2%80%A2%20Full-Stack%20Developer&descSize=18&descAlignY=58" width="100%" alt="Sheikh Noor Abdullah" />
 
-<a href="https://noor.is-a.dev/">
-  <img src="https://readme-typing-svg.demolab.com/?font=Space+Mono&weight=600&size=22&pause=1000&color=2563eb&center=true&vCenter=true&width=650&lines=4+Accepted+Research+Papers;RoboSpark+Robotics+Champion+%F0%9F%8F%86;ICPC+Dhaka+Regional+Contest+Participant;Building+ML%2C+Embedded+%26+Full-Stack+Systems" alt="Typing SVG" />
-</a>
+<a href="https://noor.is-a.dev"><img src="https://readme-typing-svg.demolab.com/?font=Space+Grotesk&weight=600&size=22&pause=1200&color=0F766E&center=true&vCenter=true&width=620&lines=4+accepted+research+papers;Explainable+ML+for+medical+data;RoboSpark+Champion+%C2%B7+ICPC+Dhaka+Regional;Full-stack+and+embedded+builder" alt="4 accepted research papers, explainable ML, RoboSpark champion" /></a>
 
-<br/><br/>
-
-<a href="https://noor.is-a.dev/"><img src="https://img.shields.io/badge/Portfolio-eff6ff?style=for-the-badge&logo=googlechrome&logoColor=2563eb" /></a>
-<a href="https://www.linkedin.com/in/sheikhnoorabdullah/"><img src="https://img.shields.io/badge/LinkedIn-eff6ff?style=for-the-badge&logo=linkedin&logoColor=2563eb" /></a>
-<a href="mailto:sheikhnoorabdullah02@gmail.com"><img src="https://img.shields.io/badge/Email-eff6ff?style=for-the-badge&logo=gmail&logoColor=2563eb" /></a>
-<a href="https://x.com/NoorAbdullah101"><img src="https://img.shields.io/badge/X-eff6ff?style=for-the-badge&logo=x&logoColor=2563eb" /></a>
-
-<br/><br/>
-
-<a href="https://github.com/NoorAbdullah02"><img src="https://komarev.com/ghpvc/?username=NoorAbdullah02&label=PROFILE+VIEWS&color=2563eb&style=for-the-badge" alt="profile views" /></a>
-<a href="https://github.com/NoorAbdullah02?tab=followers"><img src="https://img.shields.io/github/followers/NoorAbdullah02?label=FOLLOWERS&style=for-the-badge&labelColor=eff6ff&color=2563eb&logo=github&logoColor=2563eb" alt="followers" /></a>
-<a href="https://github.com/NoorAbdullah02?tab=repositories"><img src="https://img.shields.io/github/stars/NoorAbdullah02?style=for-the-badge&labelColor=eff6ff&color=2563eb&label=STARS&logo=github&logoColor=2563eb" alt="stars" /></a>
+<a href="https://noor.is-a.dev"><img src="https://img.shields.io/badge/Portfolio-0f766e?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a> <a href="https://noor.is-a.dev/cv"><img src="https://img.shields.io/badge/CV-2563eb?style=for-the-badge&logo=readthedocs&logoColor=white" alt="CV" /></a> <a href="https://www.linkedin.com/in/sheikhnoorabdullah/"><img src="https://img.shields.io/badge/LinkedIn-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a> <a href="mailto:sheikhnoorabdullah02@gmail.com"><img src="https://img.shields.io/badge/Email-b91c1c?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<br/>
+<a href="https://x.com/NoorAbdullah101"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a> <a href="https://www.facebook.com/sheikh.noor.abdullah"><img src="https://img.shields.io/badge/Facebook-1877f2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" /></a> <a href="https://www.instagram.com/sheikhnoorabdullah/"><img src="https://img.shields.io/badge/Instagram-e4405f?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a> <a href="https://www.youtube.com/@noorabdullah-dq2so"><img src="https://img.shields.io/badge/YouTube-ff0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
 
 </div>
 
-<br/>
+I'm a final-year **Information and Communication Engineering** student at BAUET, Bangladesh. I research machine learning for medical data, and I care about models that are explainable and results that are **evaluated honestly**.
 
-## `>_` About Me
+| 📄 **4** | 🤖 **Champion** | 🏆 **ICPC** | 🌍 **Cohort 4** |
+|:---:|:---:|:---:|:---:|
+| accepted papers | RoboSpark robotics | Dhaka Regional contestant | Aspire Leaders Program |
 
-```text
-class SheikhNoorAbdullah:
-    def __init__(self):
-        self.role        = "B.Sc. in ICE | Bangladesh Army University of Engineering & Technology"
-        self.focus       = ["Machine Learning Research", "Embedded Systems / IoT", "Competitive Programming", "Cybersecurity"]
-        self.languages   = ["C", "C++", "Python", "Java"]
-        self.currently   = "Publishing ML research & building embedded + full-stack systems"
-        self.fun_fact    = "I believe learning never stops."
-```
+## 🔬 Try my research
 
-- 📄 **4 accepted research papers**: 3 at IEEE CSDE 2026, 1 poster at ISRC 2026
-- 🤖 **RoboSpark Robotics Champion** — hardware design, embedded programming, real-time control
-- 🏆 **ICPC Dhaka Regional Contest** participant, representing BAUET
-- 🚀 Shipped **Noor Drive** (Next.js 15 + Flutter + Telegram MTProto storage) and **AISMS** (React 19 + Express + Neon Postgres)
-- 🧠 Building across **ML research, embedded systems and full-stack web**
-- 📫 Reach me at **sheikhnoorabdullah02@gmail.com**
-- 👨‍💻 Full portfolio: **[noor.is-a.dev](https://noor.is-a.dev/#projects)**
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://breastmnist-csde2026.vercel.app"><img src="https://noor.is-a.dev/images/case-studies/breastmnist-site.webp" width="100%" alt="Breast ultrasound classifier" /></a><br/>
+<b>Breast ultrasound classifier</b><br/>
+Three-model ensemble with test-time augmentation · IEEE CSDE 2026<br/>
+<a href="https://breastmnist-csde2026.vercel.app">Live demo</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://mini-ddsm.vercel.app"><img src="https://noor.is-a.dev/images/case-studies/mini-ddsm-site.webp" width="100%" alt="Mammogram classifier" /></a><br/>
+<b>Mammogram classifier</b><br/>
+Patient-grouped, leakage-audited ensemble on Mini-DDSM · IEEE CSDE 2026<br/>
+<a href="https://mini-ddsm.vercel.app">Live demo</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://gallstone-risk.onrender.com"><img src="https://noor.is-a.dev/images/case-studies/gallstone-site.webp" width="100%" alt="Gallstone risk predictor" /></a><br/>
+<b>Gallstone risk predictor</b><br/>
+Leakage-aware prediction from clinical and lab data · ISRC 2026<br/>
+<a href="https://gallstone-risk.onrender.com">Live demo</a> · <a href="https://github.com/NoorAbdullah02/gallstone-risk-study">Code</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/NoorAbdullah02/plant-disease-three-datasets"><img src="https://noor.is-a.dev/images/case-studies/plant-lab-vs-orchard.webp" width="100%" alt="Plant disease recognition" /></a><br/>
+<b>Plant disease recognition</b><br/>
+Do lab-trained models work in the field? 3 datasets, 230 training runs<br/>
+<a href="https://github.com/NoorAbdullah02/plant-disease-three-datasets">Code</a>
+</td>
+</tr>
+</table>
 
-<br/>
-
-## `>_` Research
+## 📚 Publications
 
 | Paper | Venue | Try it |
 |---|---|---|
@@ -54,153 +58,41 @@ class SheikhNoorAbdullah:
 | An Explainable Ensemble Machine-Learning Framework for Predicting ICU Mortality in Critically Ill Patients | IEEE CSDE 2026 | |
 | Predicting Gallstone Disease from Clinical and Laboratory Data: A Leakage-Aware Machine Learning Evaluation | ISRC 2026 (poster) | [Live demo](https://gallstone-risk.onrender.com) · [Code](https://github.com/NoorAbdullah02/gallstone-risk-study) |
 
-<sub>All research: [noor.is-a.dev/research](https://noor.is-a.dev/research)</sub>
+<sub>Details and case studies: <a href="https://noor.is-a.dev/research">noor.is-a.dev/research</a></sub>
 
-<br/>
-
-## `>_` Tech Stack
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=cpp,c,python,java,react,git,github,linux,arduino&theme=dark" />
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/Machine_Learning-eff6ff?style=for-the-badge&logoColor=2563eb" />
-<img src="https://img.shields.io/badge/PyTorch-eff6ff?style=for-the-badge&logo=pytorch&logoColor=2563eb" />
-<img src="https://img.shields.io/badge/Embedded_%2F_IoT-eff6ff?style=for-the-badge&logoColor=2563eb" />
-<img src="https://img.shields.io/badge/Cybersecurity-eff6ff?style=for-the-badge&logoColor=2563eb" />
-<img src="https://img.shields.io/badge/FastAPI-eff6ff?style=for-the-badge&logo=fastapi&logoColor=2563eb" />
-
-</div>
-
-<br/>
-
-## `>_` GitHub Analytics
-
-<div align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=NoorAbdullah02&show_icons=true&hide_border=true&rank_icon=github&count_private=true&bg_color=eff6ff&title_color=2563eb&text_color=1e293b&icon_color=2563eb" width="49%" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=NoorAbdullah02&layout=compact&hide_border=true&bg_color=eff6ff&title_color=2563eb&text_color=1e293b" width="34.5%" />
-</div>
-
-<div align="center">
-<img src="https://streak-stats.demolab.com/?user=NoorAbdullah02&hide_border=true&background=eff6ff&ring=2563eb&fire=2563eb&currStreakLabel=2563eb&sideLabels=1e293b&currStreakNum=0f172a&sideNums=0f172a&dates=64748b&stroke=bfdbfe" width="68%" />
-</div>
-
-<br/>
-
-## `>_` Milestones
-
-<div align="center">
-<img src="https://img.shields.io/badge/📄_IEEE_CSDE_2026-3_Papers_Accepted-eff6ff?style=for-the-badge&labelColor=eff6ff&color=2563eb" />
-<img src="https://img.shields.io/badge/🤖_RoboSpark-Champion-eff6ff?style=for-the-badge&labelColor=eff6ff&color=2563eb" />
-<img src="https://img.shields.io/badge/🏆_ICPC_Dhaka_Regional-Participant-eff6ff?style=for-the-badge&labelColor=eff6ff&color=2563eb" />
-<img src="https://img.shields.io/badge/📄_ISRC_2026-Paper_Accepted-eff6ff?style=for-the-badge&labelColor=eff6ff&color=2563eb" />
-</div>
-
-<details>
-<summary align="center"><b>🔎 View all achievements</b></summary>
-<br/>
-
-| Achievement | Detail |
-|---|---|
-| 🤖 Robot Making Hackathon 2025 | Team *Glitch Weavers*, organized by Robo Tech Valley, BAUET Dept. of ICE |
-| 🌍 Aspire Leaders Program — Cohort 4 | Global leadership program by Aspire Institute (2026) |
-| 🥉 IT Job Quiz — 3rd Place | BAUET ICT Club IT Job Quiz Competition 1 |
-
-</details>
-
-<br/>
-
-## `>_` Contribution Activity
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/NoorAbdullah02/NoorAbdullah02/refs/heads/output/github-contribution-grid-snake-dark.svg" />
-    <img src="https://raw.githubusercontent.com/NoorAbdullah02/NoorAbdullah02/output/github-contribution-grid-snake.svg" alt="contribution snake" width="90%"/>
-  </picture>
-</div>
-
-<br/>
-
-## `>_` Featured Projects
+## 🚀 Apps I've built
 
 <table>
 <tr>
 <td width="50%" valign="top">
-
-**☁️ Noor Drive — Personal Cloud Vault**
-<br/>Cross-platform cloud storage with zero server disk usage — Next.js 15 web app, Flutter Android client and desktop builds on Telegram MTProto.
-<br/><sub>Next.js 15 · Flutter · PostgreSQL · [Live](https://drive.noor.is-a.dev) · [Code](https://github.com/NoorAbdullah02/open-cloud-vault)</sub>
-
+<b>☁️ Noor Drive</b><br/>
+Personal cloud vault: Next.js 15 web app and Flutter client on Telegram MTProto storage<br/>
+<a href="https://drive.noor.is-a.dev">Live</a> · <a href="https://github.com/NoorAbdullah02/open-cloud-vault">Code</a>
 </td>
 <td width="50%" valign="top">
-
-**🎓 AISMS — AI Student Management System**
-<br/>Full-stack university management monorepo — role-based portals, attendance and grade automation, BDT fee accounting, dual-AI analytics.
-<br/><sub>React 19 · Express · Neon PostgreSQL · [Code](https://github.com/NoorAbdullah02/aisms)</sub>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-**🩺 XAI-MedCrossNet++**
-<br/>Tri-modal breast-cancer screening — fuses mammography images, radiomics and clinical metadata via cross-attention, with Grad-CAM++ and SHAP.
-<br/><sub>PyTorch · Medical Imaging · XAI · [Code](https://github.com/NoorAbdullah02/cancer)</sub>
-
-</td>
-<td width="50%" valign="top">
-
-**🔬 BreastMNIST Ensemble Classifier**
-<br/>IEEE CSDE 2026 paper shipped as a live demo — ensemble deep learning with test-time augmentation for breast-ultrasound classification.
-<br/><sub>PyTorch · Ensemble · [Live](https://breastmnist-csde2026.vercel.app)</sub>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-**🛡️ AI Cyber Attack Prediction Engine**
-<br/>XGBoost risk scoring for network traffic, served through FastAPI with a React monitoring dashboard.
-<br/><sub>Python · XGBoost · FastAPI · [Code](https://github.com/NoorAbdullah02/AI-Cyber-Attack-Prediction)</sub>
-
-</td>
-<td width="50%" valign="top">
-
-**🌿 Plant Disease Recognition**
-<br/>Cross-domain ConvNeXt-Small on three leaf-disease datasets (43 classes) — 99.33% Macro-F1 in-domain, 91.55% on an unseen coffee-farm set.
-<br/><sub>PyTorch · Computer Vision · [Code](https://github.com/NoorAbdullah02/plant-disease-three-datasets)</sub>
-
+<b>🎓 AISMS</b><br/>
+University management system: React 19, Express and Neon PostgreSQL<br/>
+<a href="https://github.com/NoorAbdullah02/aisms">Code</a>
 </td>
 </tr>
 </table>
 
-<details>
-<summary><b>🔎 View all projects</b></summary>
-<br/>
-
-| Project | Description |
-|---|---|
-| 🎮 DIY Handheld Gaming Console | ATmega328P + I2C OLED handheld built on perfboard, game logic in C via Arduino IDE |
-| 🧮 Elegant Calculator | Python/Tkinter calculator with constants, Undo and a polished modern UI |
-
-</details>
-
-<br/>
-
-## `>_` Connect With Me
+## 🧰 Toolbox
 
 <div align="center">
-<a href="https://www.linkedin.com/in/sheikhnoorabdullah/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="https://x.com/NoorAbdullah101"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" /></a>
-<a href="https://www.facebook.com/sheikh.noor.abdullah"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" /></a>
-<a href="https://www.instagram.com/sheikhnoorabdullah/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
-<a href="https://www.youtube.com/@noorabdullah-dq2so"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" /></a>
+<img src="https://skillicons.dev/icons?i=python,pytorch,cpp,c,java,js,ts,react,nextjs,nodejs,express,fastapi,postgres,flutter,arduino,linux,git&perline=9&theme=light" alt="Python, PyTorch, C++, C, Java, JavaScript, TypeScript, React, Next.js, Node.js, Express, FastAPI, PostgreSQL, Flutter, Arduino, Linux, Git" />
 </div>
 
-<br/>
+## 📈 Activity
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0ea5e9,100:2563eb&height=120&section=footer" width="100%"/>
+<div align="center">
+<img src="https://github-readme-stats.vercel.app/api?username=NoorAbdullah02&show_icons=true&hide_rank=true&hide_border=true&count_private=true&theme=default&title_color=0f766e&icon_color=2563eb" height="170" alt="GitHub stats" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=NoorAbdullah02&layout=compact&hide_border=true&title_color=0f766e" height="170" alt="Most used languages" />
 
+<picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/NoorAbdullah02/NoorAbdullah02/refs/heads/output/github-contribution-grid-snake-dark.svg" />
+    <img src="https://raw.githubusercontent.com/NoorAbdullah02/NoorAbdullah02/output/github-contribution-grid-snake.svg" alt="contribution snake" width="90%"/>
+  </picture>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563eb,100:0f766e&height=110&section=footer" width="100%" alt="" />
 </div>
