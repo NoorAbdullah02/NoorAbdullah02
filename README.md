@@ -1,23 +1,23 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:101826,100:c98a2c&height=220&section=header&text=Sheikh%20Noor%20Abdullah&fontSize=46&fontColor=ffffff&fontAlignY=38&desc=ICPC%20Contestant%20%E2%80%A2%20ML%20Researcher%20%E2%80%A2%20RoboSpark%20Champion&descSize=18&descAlignY=58&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563eb,100:0ea5e9&height=220&section=header&text=Sheikh%20Noor%20Abdullah&fontSize=46&fontColor=ffffff&fontAlignY=38&desc=ICPC%20Contestant%20%E2%80%A2%20ML%20Researcher%20%E2%80%A2%20RoboSpark%20Champion&descSize=18&descAlignY=58&animation=fadeIn" width="100%"/>
 
 <a href="https://noor.is-a.dev/">
-  <img src="https://readme-typing-svg.demolab.com/?font=Space+Mono&weight=600&size=22&pause=1000&color=C98A2C&center=true&vCenter=true&width=650&lines=3+Papers+Accepted+at+IEEE+CSDE+2026;RoboSpark+Robotics+Champion+%F0%9F%8F%86;ICPC+Dhaka+Regional+Contest+Participant;Building+ML%2C+Embedded+%26+Full-Stack+Systems" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com/?font=Space+Mono&weight=600&size=22&pause=1000&color=2563eb&center=true&vCenter=true&width=650&lines=4+Accepted+Research+Papers;RoboSpark+Robotics+Champion+%F0%9F%8F%86;ICPC+Dhaka+Regional+Contest+Participant;Building+ML%2C+Embedded+%26+Full-Stack+Systems" alt="Typing SVG" />
 </a>
 
 <br/><br/>
 
-<a href="https://noor.is-a.dev/"><img src="https://img.shields.io/badge/Portfolio-101826?style=for-the-badge&logo=googlechrome&logoColor=C98A2C" /></a>
-<a href="https://www.linkedin.com/in/sheikhnoorabdullah/"><img src="https://img.shields.io/badge/LinkedIn-101826?style=for-the-badge&logo=linkedin&logoColor=C98A2C" /></a>
-<a href="mailto:sheikhnoorabdullah02@gmail.com"><img src="https://img.shields.io/badge/Email-101826?style=for-the-badge&logo=gmail&logoColor=C98A2C" /></a>
-<a href="https://x.com/NoorAbdullah101"><img src="https://img.shields.io/badge/X-101826?style=for-the-badge&logo=x&logoColor=C98A2C" /></a>
+<a href="https://noor.is-a.dev/"><img src="https://img.shields.io/badge/Portfolio-eff6ff?style=for-the-badge&logo=googlechrome&logoColor=2563eb" /></a>
+<a href="https://www.linkedin.com/in/sheikhnoorabdullah/"><img src="https://img.shields.io/badge/LinkedIn-eff6ff?style=for-the-badge&logo=linkedin&logoColor=2563eb" /></a>
+<a href="mailto:sheikhnoorabdullah02@gmail.com"><img src="https://img.shields.io/badge/Email-eff6ff?style=for-the-badge&logo=gmail&logoColor=2563eb" /></a>
+<a href="https://x.com/NoorAbdullah101"><img src="https://img.shields.io/badge/X-eff6ff?style=for-the-badge&logo=x&logoColor=2563eb" /></a>
 
 <br/><br/>
 
-<a href="https://github.com/NoorAbdullah02"><img src="https://komarev.com/ghpvc/?username=NoorAbdullah02&label=PROFILE+VIEWS&color=c98a2c&style=for-the-badge" alt="profile views" /></a>
-<a href="https://github.com/NoorAbdullah02?tab=followers"><img src="https://img.shields.io/github/followers/NoorAbdullah02?label=FOLLOWERS&style=for-the-badge&labelColor=101826&color=c98a2c&logo=github&logoColor=c98a2c" alt="followers" /></a>
-<a href="https://github.com/NoorAbdullah02?tab=repositories"><img src="https://img.shields.io/github/stars/NoorAbdullah02?style=for-the-badge&labelColor=101826&color=c98a2c&label=STARS&logo=github&logoColor=c98a2c" alt="stars" /></a>
+<a href="https://github.com/NoorAbdullah02"><img src="https://komarev.com/ghpvc/?username=NoorAbdullah02&label=PROFILE+VIEWS&color=2563eb&style=for-the-badge" alt="profile views" /></a>
+<a href="https://github.com/NoorAbdullah02?tab=followers"><img src="https://img.shields.io/github/followers/NoorAbdullah02?label=FOLLOWERS&style=for-the-badge&labelColor=eff6ff&color=2563eb&logo=github&logoColor=2563eb" alt="followers" /></a>
+<a href="https://github.com/NoorAbdullah02?tab=repositories"><img src="https://img.shields.io/github/stars/NoorAbdullah02?style=for-the-badge&labelColor=eff6ff&color=2563eb&label=STARS&logo=github&logoColor=2563eb" alt="stars" /></a>
 
 </div>
 
@@ -35,14 +35,26 @@ class SheikhNoorAbdullah:
         self.fun_fact    = "I believe learning never stops."
 ```
 
-- 📄 **3 research papers accepted at IEEE CSDE 2026** — medical imaging & explainable ML
-- 📄 Research paper accepted at **ISRC 2026** (Dhaka University Research Society)
+- 📄 **4 accepted research papers**: 3 at IEEE CSDE 2026, 1 poster at ISRC 2026
 - 🤖 **RoboSpark Robotics Champion** — hardware design, embedded programming, real-time control
 - 🏆 **ICPC Dhaka Regional Contest** participant, representing BAUET
 - 🚀 Shipped **Noor Drive** (Next.js 15 + Flutter + Telegram MTProto storage) and **AISMS** (React 19 + Express + Neon Postgres)
 - 🧠 Building across **ML research, embedded systems and full-stack web**
 - 📫 Reach me at **sheikhnoorabdullah02@gmail.com**
 - 👨‍💻 Full portfolio: **[noor.is-a.dev](https://noor.is-a.dev/#projects)**
+
+<br/>
+
+## `>_` Research
+
+| Paper | Venue | Try it |
+|---|---|---|
+| Ensemble Deep Learning with Test-Time Augmentation for Breast Ultrasound Classification on BreastMNIST | IEEE CSDE 2026 | [Live demo](https://breastmnist-csde2026.vercel.app) |
+| Multi-Backbone Ensemble Learning for Robust Breast Cancer Classification on the Mini-DDSM Mammography Dataset | IEEE CSDE 2026 | [Live demo](https://mini-ddsm.vercel.app) |
+| An Explainable Ensemble Machine-Learning Framework for Predicting ICU Mortality in Critically Ill Patients | IEEE CSDE 2026 | |
+| Predicting Gallstone Disease from Clinical and Laboratory Data: A Leakage-Aware Machine Learning Evaluation | ISRC 2026 (poster) | [Live demo](https://gallstone-risk.onrender.com) · [Code](https://github.com/NoorAbdullah02/gallstone-risk-study) |
+
+<sub>All research: [noor.is-a.dev/research](https://noor.is-a.dev/research)</sub>
 
 <br/>
 
@@ -54,11 +66,11 @@ class SheikhNoorAbdullah:
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/Machine_Learning-101826?style=for-the-badge&logoColor=C98A2C" />
-<img src="https://img.shields.io/badge/PyTorch-101826?style=for-the-badge&logo=pytorch&logoColor=C98A2C" />
-<img src="https://img.shields.io/badge/Embedded_%2F_IoT-101826?style=for-the-badge&logoColor=C98A2C" />
-<img src="https://img.shields.io/badge/Cybersecurity-101826?style=for-the-badge&logoColor=C98A2C" />
-<img src="https://img.shields.io/badge/FastAPI-101826?style=for-the-badge&logo=fastapi&logoColor=C98A2C" />
+<img src="https://img.shields.io/badge/Machine_Learning-eff6ff?style=for-the-badge&logoColor=2563eb" />
+<img src="https://img.shields.io/badge/PyTorch-eff6ff?style=for-the-badge&logo=pytorch&logoColor=2563eb" />
+<img src="https://img.shields.io/badge/Embedded_%2F_IoT-eff6ff?style=for-the-badge&logoColor=2563eb" />
+<img src="https://img.shields.io/badge/Cybersecurity-eff6ff?style=for-the-badge&logoColor=2563eb" />
+<img src="https://img.shields.io/badge/FastAPI-eff6ff?style=for-the-badge&logo=fastapi&logoColor=2563eb" />
 
 </div>
 
@@ -67,12 +79,12 @@ class SheikhNoorAbdullah:
 ## `>_` GitHub Analytics
 
 <div align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=NoorAbdullah02&show_icons=true&hide_border=true&rank_icon=github&count_private=true&bg_color=101826&title_color=c98a2c&text_color=cfd6e1&icon_color=c98a2c" width="49%" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=NoorAbdullah02&layout=compact&hide_border=true&bg_color=101826&title_color=c98a2c&text_color=cfd6e1" width="34.5%" />
+<img src="https://github-readme-stats.vercel.app/api?username=NoorAbdullah02&show_icons=true&hide_border=true&rank_icon=github&count_private=true&bg_color=eff6ff&title_color=2563eb&text_color=1e293b&icon_color=2563eb" width="49%" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=NoorAbdullah02&layout=compact&hide_border=true&bg_color=eff6ff&title_color=2563eb&text_color=1e293b" width="34.5%" />
 </div>
 
 <div align="center">
-<img src="https://streak-stats.demolab.com/?user=NoorAbdullah02&hide_border=true&background=101826&ring=c98a2c&fire=c98a2c&currStreakLabel=c98a2c&sideLabels=cfd6e1&currStreakNum=ffffff&sideNums=ffffff&dates=7d8698&stroke=182435" width="68%" />
+<img src="https://streak-stats.demolab.com/?user=NoorAbdullah02&hide_border=true&background=eff6ff&ring=2563eb&fire=2563eb&currStreakLabel=2563eb&sideLabels=1e293b&currStreakNum=0f172a&sideNums=0f172a&dates=64748b&stroke=bfdbfe" width="68%" />
 </div>
 
 <br/>
@@ -80,10 +92,10 @@ class SheikhNoorAbdullah:
 ## `>_` Milestones
 
 <div align="center">
-<img src="https://img.shields.io/badge/📄_IEEE_CSDE_2026-3_Papers_Accepted-101826?style=for-the-badge&labelColor=101826&color=c98a2c" />
-<img src="https://img.shields.io/badge/🤖_RoboSpark-Champion-101826?style=for-the-badge&labelColor=101826&color=c98a2c" />
-<img src="https://img.shields.io/badge/🏆_ICPC_Dhaka_Regional-Participant-101826?style=for-the-badge&labelColor=101826&color=c98a2c" />
-<img src="https://img.shields.io/badge/📄_ISRC_2026-Paper_Accepted-101826?style=for-the-badge&labelColor=101826&color=c98a2c" />
+<img src="https://img.shields.io/badge/📄_IEEE_CSDE_2026-3_Papers_Accepted-eff6ff?style=for-the-badge&labelColor=eff6ff&color=2563eb" />
+<img src="https://img.shields.io/badge/🤖_RoboSpark-Champion-eff6ff?style=for-the-badge&labelColor=eff6ff&color=2563eb" />
+<img src="https://img.shields.io/badge/🏆_ICPC_Dhaka_Regional-Participant-eff6ff?style=for-the-badge&labelColor=eff6ff&color=2563eb" />
+<img src="https://img.shields.io/badge/📄_ISRC_2026-Paper_Accepted-eff6ff?style=for-the-badge&labelColor=eff6ff&color=2563eb" />
 </div>
 
 <details>
@@ -142,7 +154,7 @@ class SheikhNoorAbdullah:
 
 **🔬 BreastMNIST Ensemble Classifier**
 <br/>IEEE CSDE 2026 paper shipped as a live demo — ensemble deep learning with test-time augmentation for breast-ultrasound classification.
-<br/><sub>PyTorch · Ensemble · [Live](https://breastmnist-csde2026.vercel.app) · [Code](https://github.com/NoorAbdullah02/BrestMinist)</sub>
+<br/><sub>PyTorch · Ensemble · [Live](https://breastmnist-csde2026.vercel.app)</sub>
 
 </td>
 </tr>
@@ -189,6 +201,6 @@ class SheikhNoorAbdullah:
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:c98a2c,100:101826&height=120&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0ea5e9,100:2563eb&height=120&section=footer" width="100%"/>
 
 </div>
