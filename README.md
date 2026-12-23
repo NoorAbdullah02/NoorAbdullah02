@@ -1,12 +1,12 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f766e,100:2563eb&height=210&section=header&text=Sheikh%20Noor%20Abdullah&fontSize=44&fontColor=ffffff&fontAlignY=36&desc=Machine-Learning%20Researcher%20%E2%80%A2%20Full-Stack%20Developer&descSize=18&descAlignY=58" width="100%" alt="Sheikh Noor Abdullah" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:2b230f&height=210&section=header&text=Sheikh%20Noor%20Abdullah&fontSize=44&fontColor=f2c14e&fontAlignY=36&desc=Machine-Learning%20Researcher%20%E2%80%A2%20Full-Stack%20Developer&descSize=18&descAlignY=58" width="100%" alt="Sheikh Noor Abdullah" />
 
-<a href="https://noor.is-a.dev"><img src="https://readme-typing-svg.demolab.com/?font=Space+Grotesk&weight=600&size=22&pause=1200&color=0F766E&center=true&vCenter=true&width=620&lines=4+accepted+research+papers;Explainable+ML+for+medical+data;RoboSpark+Champion+%C2%B7+ICPC+Dhaka+Regional;Full-stack+and+embedded+builder" alt="4 accepted research papers, explainable ML, RoboSpark champion" /></a>
+<a href="https://noor.is-a.dev"><img src="https://readme-typing-svg.demolab.com/?font=Space+Grotesk&weight=600&size=22&pause=1200&color=F2C14E&center=true&vCenter=true&width=620&lines=4+accepted+research+papers;Explainable+ML+for+medical+data;RoboSpark+Champion+%C2%B7+ICPC+Dhaka+Regional;Full-stack+and+embedded+builder" alt="4 accepted research papers, explainable ML, RoboSpark champion" /></a>
 
-<a href="https://noor.is-a.dev"><img src="https://img.shields.io/badge/Portfolio-0f766e?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a> <a href="https://noor.is-a.dev/cv"><img src="https://img.shields.io/badge/CV-2563eb?style=for-the-badge&logo=readthedocs&logoColor=white" alt="CV" /></a> <a href="https://www.linkedin.com/in/sheikhnoorabdullah/"><img src="https://img.shields.io/badge/LinkedIn-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a> <a href="mailto:sheikhnoorabdullah02@gmail.com"><img src="https://img.shields.io/badge/Email-b91c1c?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://noor.is-a.dev"><img src="https://img.shields.io/badge/Portfolio-161b22?style=for-the-badge&logo=googlechrome&logoColor=f2c14e" alt="Portfolio" /></a> <a href="https://noor.is-a.dev/cv"><img src="https://img.shields.io/badge/CV-161b22?style=for-the-badge&logo=readthedocs&logoColor=f2c14e" alt="CV" /></a> <a href="https://www.linkedin.com/in/sheikhnoorabdullah/"><img src="https://img.shields.io/badge/LinkedIn-161b22?style=for-the-badge&logo=linkedin&logoColor=f2c14e" alt="LinkedIn" /></a> <a href="mailto:sheikhnoorabdullah02@gmail.com"><img src="https://img.shields.io/badge/Email-161b22?style=for-the-badge&logo=gmail&logoColor=f2c14e" alt="Email" /></a>
 <br/>
-<a href="https://x.com/NoorAbdullah101"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a> <a href="https://www.facebook.com/sheikh.noor.abdullah"><img src="https://img.shields.io/badge/Facebook-1877f2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" /></a> <a href="https://www.instagram.com/sheikhnoorabdullah/"><img src="https://img.shields.io/badge/Instagram-e4405f?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a> <a href="https://www.youtube.com/@noorabdullah-dq2so"><img src="https://img.shields.io/badge/YouTube-ff0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
+<a href="https://x.com/NoorAbdullah101"><img src="https://img.shields.io/badge/X-161b22?style=for-the-badge&logo=x&logoColor=f2c14e" alt="X" /></a> <a href="https://www.facebook.com/sheikh.noor.abdullah"><img src="https://img.shields.io/badge/Facebook-161b22?style=for-the-badge&logo=facebook&logoColor=f2c14e" alt="Facebook" /></a> <a href="https://www.instagram.com/sheikhnoorabdullah/"><img src="https://img.shields.io/badge/Instagram-161b22?style=for-the-badge&logo=instagram&logoColor=f2c14e" alt="Instagram" /></a> <a href="https://www.youtube.com/@noorabdullah-dq2so"><img src="https://img.shields.io/badge/YouTube-161b22?style=for-the-badge&logo=youtube&logoColor=f2c14e" alt="YouTube" /></a>
 
 </div>
 
@@ -80,19 +80,19 @@ University management system: React 19, Express and Neon PostgreSQL<br/>
 ## 🧰 Toolbox
 
 <div align="center">
-<img src="https://skillicons.dev/icons?i=python,pytorch,cpp,c,java,js,ts,react,nextjs,nodejs,express,fastapi,postgres,flutter,arduino,linux,git&perline=9&theme=light" alt="Python, PyTorch, C++, C, Java, JavaScript, TypeScript, React, Next.js, Node.js, Express, FastAPI, PostgreSQL, Flutter, Arduino, Linux, Git" />
+<img src="https://skillicons.dev/icons?i=python,pytorch,cpp,c,java,js,ts,react,nextjs,nodejs,express,fastapi,postgres,flutter,arduino,linux,git&perline=9&theme=dark" alt="Python, PyTorch, C++, C, Java, JavaScript, TypeScript, React, Next.js, Node.js, Express, FastAPI, PostgreSQL, Flutter, Arduino, Linux, Git" />
 </div>
 
 ## 📈 Activity
 
 <div align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=NoorAbdullah02&show_icons=true&hide_rank=true&hide_border=true&count_private=true&theme=default&title_color=0f766e&icon_color=2563eb" height="170" alt="GitHub stats" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=NoorAbdullah02&layout=compact&hide_border=true&title_color=0f766e" height="170" alt="Most used languages" />
+<img src="https://github-readme-stats.vercel.app/api?username=NoorAbdullah02&show_icons=true&hide_rank=true&hide_border=true&count_private=true&bg_color=0d1117&title_color=f2c14e&icon_color=f2c14e&text_color=e6edf3" height="170" alt="GitHub stats" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=NoorAbdullah02&layout=compact&hide_border=true&bg_color=0d1117&title_color=f2c14e&text_color=e6edf3" height="170" alt="Most used languages" />
 
 <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/NoorAbdullah02/NoorAbdullah02/refs/heads/output/github-contribution-grid-snake-dark.svg" />
     <img src="https://raw.githubusercontent.com/NoorAbdullah02/NoorAbdullah02/output/github-contribution-grid-snake.svg" alt="contribution snake" width="90%"/>
   </picture>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563eb,100:0f766e&height=110&section=footer" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2b230f,100:0d1117&height=110&section=footer" width="100%" alt="" />
 </div>
