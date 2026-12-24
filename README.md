@@ -12,6 +12,10 @@
 
 I'm a final-year **Information and Communication Engineering** student at BAUET, Bangladesh. I research machine learning for medical data, and I care about models that are explainable and results that are **evaluated honestly**.
 
+🎓 **B.Sc. in ICE, BAUET** · 2022 — 2027 (expected)
+
+🧭 **Research interests:** medical image analysis · deep learning · explainable AI · Bangla language processing · agricultural computer vision · AI in education · cyber security
+
 | 📄 **4** | 🤖 **Champion** | 🏆 **ICPC** | 🌍 **Cohort 4** |
 |:---:|:---:|:---:|:---:|
 | accepted papers | RoboSpark robotics | Dhaka Regional contestant | Aspire Leaders Program |
